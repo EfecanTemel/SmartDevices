@@ -96,3 +96,19 @@ Ich habe gelernt, dass für technische Gehäuse eine CAD-Software notwendig ist,
 - Abmessungen des ESP32-C6 ermittelt und für die Gehäuseplanung berücksichtigt
 - Mit dem webbasierten 3D-Modellierungsprogramm **SelfCAD** gearbeitet
 - Eigenes Gehäuse für den XIAO ESP32-C6 in SelfCAD konstruiert
+
+## Weekly Report 05.11.2026
+
+Schaltung für die Fernbedienung mit XIAO ESP32-C6, zwei Tastern, LED und Widerstand geplant.
+
+Schaltung in Wokwi aufgebaut und getestet.
+
+Arduino-Code zum Ein- und Ausschalten der LED über die Taster erstellt.
+
+## Weekly Report 12.11.2026
+
+3D-Gehäuse für Fernbedienung und XIAO ESP32-C6 weiterentwickelt.
+
+Maße, USB-C-Aussparung, Tasterpositionen sowie Deckel und Unterteil angepasst.
+
+STL-Dateien für den späteren 3D-Druck vorbereitet.
