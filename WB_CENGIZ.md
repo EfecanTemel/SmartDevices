@@ -154,5 +154,9 @@ Die Docker-Umgebung wurde eingerichtet, das offizielle Home-Assistant-Repository
 
 
 
+#Wochenbericht - 26.11.2026
 
+- Ich habe auf meinem Handy HA installiert und die LED damit gesteuert.
+
+#Wochenbericht - 3.12.2026
 
