@@ -159,4 +159,10 @@ Die Docker-Umgebung wurde eingerichtet, das offizielle Home-Assistant-Repository
 - Ich habe auf meinem Handy HA installiert und die LED damit gesteuert.
 
 # Wochenbericht - 3.12.2026
-
+-Passende Zigbee-Firmware für den XIAO ESP32-C6 gesucht, heruntergeladen und geflasht.
+-Arduino IDE eingerichtet und die notwendigen Board-Einstellungen vorgenommen.
+-Einen Programmcode für einen Zigbee-Taster zur Ein- und Ausschaltung einer Lampe erstellt.
+-Aufgetretene Kompilierungsfehler behoben und den Code erfolgreich auf den Mikrocontroller hochgeladen.
+-Über den Serial Monitor die Funktion der Firmware überprüft.
+-Über einen SSH-Tunnel auf die Zigbee2MQTT-Weboberfläche zugegriffen.
+-Versucht, den ESP32-C6 mit dem bestehenden Zigbee-Gateway zu koppeln. Die Verbindung konnte noch nicht erfolgreich hergestellt werden.
