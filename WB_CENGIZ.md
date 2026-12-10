@@ -171,4 +171,4 @@ Die Docker-Umgebung wurde eingerichtet, das offizielle Home-Assistant-Repository
 
 -Über einen SSH-Tunnel auf die Zigbee2MQTT-Weboberfläche zugegriffen.
 
--Versucht, den ESP32-C6 mit dem bestehenden Zigbee-Gateway zu koppeln. Die Verbindung konnte noch nicht erfolgreich hergestellt werden.
+-Versucht, den ESP32-C6 mit dem bestehenden Zigbee-Gateway zu koppeln mit der IP-Adresse 127.0.0.1:18080 . 
